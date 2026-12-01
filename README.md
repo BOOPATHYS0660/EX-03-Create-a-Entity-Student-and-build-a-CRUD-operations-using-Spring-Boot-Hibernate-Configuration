@@ -1,7 +1,4 @@
 # EXp_03_-Entity-Student-and-build-a-CRUD-operations-using-Spring-Boot-Hibernate-Configuration
-## NAME : MOULISHWAR G
-## REGISTER NO : 2305001020
-
 ## AIM:
 To develop a Spring Boot application that performs CRUD (Create, Read, Update, Delete) operations on a Student entity using Spring Data JPA (Hibernate).
 
